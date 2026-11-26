@@ -1,0 +1,11 @@
+{
+  "name": "eczane-maps-playwright-tests",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:eczane-maps": "playwright test tests/eczane-maps.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}
